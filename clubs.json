@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "name": "الأهلي",
+    "short_name": "AHL",
+    "primary_color": "#D32F2F",
+    "secondary_color": "#FFFFFF",
+    "budget": 45000000,
+    "stadium": "ستاد القاهرة الدولي",
+    "reputation": 92
+  },
+  {
+    "id": 2,
+    "name": "الزمالك",
+    "short_name": "ZMK",
+    "primary_color": "#FFFFFF",
+    "secondary_color": "#D32F2F",
+    "budget": 32000000,
+    "stadium": "ستاد القاهرة الدولي",
+    "reputation": 89
+  },
+  {
+    "id": 3,
+    "name": "بيراميدز",
+    "short_name": "PYR",
+    "primary_color": "#1976D2",
+    "secondary_color": "#FFFFFF",
+    "budget": 50000000,
+    "stadium": "ستاد الدفاع الجوي",
+    "reputation": 87
+  },
+  {
+    "id": 4,
+    "name": "سيراميكا كليوباترا",
+    "short_name": "CER",
+    "primary_color": "#8E24AA",
+    "secondary_color": "#FFB300",
+    "budget": 18000000,
+    "stadium": "ستاد المقاولون العرب",
+    "reputation": 78
+  },
+  {
+    "id": 5,
+    "name": "الاتحاد السكندري",
+    "short_name": "ITH",
+    "primary_color": "#2E7D32",
+    "secondary_color": "#FFFFFF",
+    "budget": 14000000,
+    "stadium": "ستاد الإسكندرية",
+    "reputation": 77
+  },
+  {
+    "id": 6,
+    "name": "المصري البورسعيدي",
+    "short_name": "MAS",
+    "primary_color": "#1B5E20",
+    "secondary_color": "#FFFFFF",
+    "budget": 16000000,
+    "stadium": "ستاد برج العرب",
+    "reputation": 80
+  },
+  {
+    "id": 7,
+    "name": "سموحة",
+    "short_name": "SMU",
+    "primary_color": "#0288D1",
+    "secondary_color": "#FFFFFF",
+    "budget": 13000000,
+    "stadium": "ستاد الإسكندرية",
+    "reputation": 76
+  },
+  {
+    "id": 8,
+    "name": "مودرن سبورت",
+    "short_name": "MOD",
+    "primary_color": "#C62828",
+    "secondary_color": "#212121",
+    "budget": 17000000,
+    "stadium": "ستاد السلام",
+    "reputation": 77
+  },
+  {
+    "id": 9,
+    "name": "المقاولون العرب",
+    "short_name": "MOK",
+    "primary_color": "#FBC02D",
+    "secondary_color": "#212121",
+    "budget": 11000000,
+    "stadium": "ستاد عثمان أحمد عثمان",
+    "reputation": 74
+  },
+  {
+    "id": 10,
+    "name": "البنك الأهلي",
+    "short_name": "NBE",
+    "primary_color": "#EF6C00",
+    "secondary_color": "#1B5E20",
+    "budget": 15000000,
+    "stadium": "ستاد القاهرة الدولي",
+    "reputation": 75
+  },
+  {
+    "id": 11,
+    "name": "زد إف سي",
+    "short_name": "ZED",
+    "primary_color": "#2E7D32",
+    "secondary_color": "#FBC02D",
+    "budget": 19000000,
+    "stadium": "ستاد القاهرة الدولي",
+    "reputation": 76
+  },
+  {
+    "id": 12,
+    "name": "بتروجيت",
+    "short_name": "PET",
+    "primary_color": "#1565C0",
+    "secondary_color": "#D32F2F",
+    "budget": 10000000,
+    "stadium": "ستاد بتروسبورت",
+    "reputation": 72
+  },
+  {
+    "id": 13,
+    "name": "القناة",
+    "short_name": "QAN",
+    "primary_color": "#00838F",
+    "secondary_color": "#FFFFFF",
+    "budget": 8000000,
+    "stadium": "ستاد هيئة قناة السويس",
+    "reputation": 70
+  },
+  {
+    "id": 14,
+    "name": "طلائع الجيش",
+    "short_name": "TAL",
+    "primary_color": "#B71C1C",
+    "secondary_color": "#212121",
+    "budget": 11000000,
+    "stadium": "ستاد جهاز الرياضة",
+    "reputation": 73
+  },
+  {
+    "id": 15,
+    "name": "وادي دجلة",
+    "short_name": "WAD",
+    "primary_color": "#F9A825",
+    "secondary_color": "#212121",
+    "budget": 10500000,
+    "stadium": "ستاد السلام",
+    "reputation": 72
+  },
+  {
+    "id": 16,
+    "name": "إنبي",
+    "short_name": "ENP",
+    "primary_color": "#0D47A1",
+    "secondary_color": "#FFFFFF",
+    "budget": 13500000,
+    "stadium": "ستاد بتروسبورت",
+    "reputation": 75
+  },
+  {
+    "id": 17,
+    "name": "غزل المحلة",
+    "short_name": "GHA",
+    "primary_color": "#4FC3F7",
+    "secondary_color": "#FFFFFF",
+    "budget": 9500000,
+    "stadium": "ستاد غزل المحلة",
+    "reputation": 73
+  },
+  {
+    "id": 18,
+    "name": "بترول أسيوط",
+    "short_name": "BTR",
+    "primary_color": "#D84315",
+    "secondary_color": "#212121",
+    "budget": 7500000,
+    "stadium": "ستاد بترول أسيوط",
+    "reputation": 69
+  },
+  {
+    "id": 19,
+    "name": "أبو قير للأسمدة",
+    "short_name": "ABQ",
+    "primary_color": "#388E3C",
+    "secondary_color": "#FFF176",
+    "budget": 7800000,
+    "stadium": "ستاد أبو قير",
+    "reputation": 69
+  },
+  {
+    "id": 20,
+    "name": "الجونة",
+    "short_name": "GOU",
+    "primary_color": "#212121",
+    "secondary_color": "#FFFFFF",
+    "budget": 12000000,
+    "stadium": "ستاد خالد بشارة",
+    "reputation": 74
+  }
+]
